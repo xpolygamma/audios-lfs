@@ -1,0 +1,21 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+H_Music_2022_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+N5_Music_2015_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+N5_Music_2019_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+H_Music_2015_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+H_Music_2017_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+H_Music_2018_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+H_Music_2023_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+N5_Music_2022_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+N5_Music_2023_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+H_Music_2016_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+H_Music_2019_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+H_Music_2024_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+N5_Music_2014_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+N5_Music_2017_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+N5_Music_2021_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+N5_Music_2016_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+N5_Music_2018_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
+N5_Music_2024_Audio.mp3 filter=lfs diff=lfs merge=lfs -text
